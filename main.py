@@ -29,3 +29,14 @@ def generer_cartes():
     for valeur in val_cartes:
         for signe in signes_cartes:
             liste_cartes.append((valeur, signe))    
+
+    return liste_cartes
+
+def melanger_cartes(cartes):
+    shuffle(cartes)
+    return cartes
+
+liste_cartes = generer_cartes()
+liste_cartes = melanger_cartes(liste_cartes)
+
+print(liste_cartes)
