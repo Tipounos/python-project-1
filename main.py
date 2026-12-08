@@ -1,6 +1,6 @@
 from random import shuffle
 
-num_cartes = {
+val_cartes = {
     "2": 2,
     "3": 3,
     "4": 4,
@@ -19,8 +19,13 @@ num_cartes = {
 signes_cartes = [
     "pique",
     "coeur",
-    "trèfle",
+    "trefle",
     "carreaux"
 ]
 
 liste_cartes = []
+
+def generer_cartes():
+    for valeur in val_cartes:
+        for signe in signes_cartes:
+            liste_cartes.append((valeur, signe))    
